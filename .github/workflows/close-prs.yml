@@ -1,0 +1,37 @@
+name: Lukk pull requests automatisk
+
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kommenter og lukk
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const msg = [
+              'Takk for at du ønsker å bidra! 🙏',
+              '',
+              'Dette repoet er kun for **saker og tilbakemeldinger** fra brukere av app.nsff.no — ikke for kode.',
+              'All utvikling skjer i et internt repo, så denne pull requesten blir lukket uten behandling.',
+              '',
+              'Har du funnet en feil eller har et forslag? [Opprett en sak](https://github.com/Grensesnitt/app.nsff.no-issues/issues/new/choose) i stedet.'
+            ].join('\n');
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.payload.pull_request.number,
+              body: msg
+            });
+            await github.rest.pulls.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: context.payload.pull_request.number,
+              state: 'closed'
+            });
