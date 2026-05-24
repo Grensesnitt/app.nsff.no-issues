@@ -1,4 +1,4 @@
-# app.nsff.no — saker og ønsker
+# Nye app.nsff.no — saker og ønsker
 
 Dette er stedet for å melde inn **feil**, **forslag** og **spørsmål** til [app.nsff.no](https://app.nsff.no).
 
