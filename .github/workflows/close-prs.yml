@@ -18,7 +18,7 @@ jobs:
             const msg = [
               'Takk for at du ønsker å bidra! 🙏',
               '',
-              'Dette repoet er kun for **saker og tilbakemeldinger** fra brukere av app.nsff.no — ikke for kode.',
+              'Dette repoet er kun for **saker og tilbakemeldinger** fra brukere av Nye app.nsff.no — ikke for kode.',
               'All utvikling skjer i et internt repo, så denne pull requesten blir lukket uten behandling.',
               '',
               'Har du funnet en feil eller har et forslag? [Opprett en sak](https://github.com/Grensesnitt/app.nsff.no-issues/issues/new/choose) i stedet.'

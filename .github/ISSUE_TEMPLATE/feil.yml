@@ -1,5 +1,5 @@
 name: 🐞 Feilmelding
-description: Noe i app.nsff.no fungerer ikke som det skal
+description: Noe i Nye app.nsff.no fungerer ikke som det skal
 title: "[Feil]: "
 labels: ["feil"]
 body:
@@ -38,7 +38,7 @@ body:
     id: side
     attributes:
       label: Hvilken side eller URL gjelder det?
-      placeholder: F.eks. https://app.nsff.no/admin/medlemmer
+      placeholder: F.eks. /admin/medlemmer eller hele URL-en fra adresselinjen
   - type: dropdown
     id: enhet
     attributes:
@@ -63,6 +63,6 @@ body:
   - type: input
     id: versjon
     attributes:
-      label: Versjon av app.nsff.no (om du vet)
+      label: Versjon av Nye app.nsff.no (om du vet)
       description: Du finner versjonsnummeret på innloggingssiden og under /om.
       placeholder: F.eks. v2.0.0-beta.5

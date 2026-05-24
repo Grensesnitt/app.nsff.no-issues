@@ -1,6 +1,6 @@
-# app.nsff.no — saker og ønsker
+# Nye app.nsff.no — saker og ønsker
 
-Dette er stedet for å melde inn **feil**, **forslag** og **spørsmål** til [app.nsff.no](https://app.nsff.no).
+Dette er stedet for å melde inn **feil**, **forslag** og **spørsmål** til **Nye app.nsff.no** — den nye versjonen av medlems- og konkurransesystemet til NSFF. Siden er foreløpig under utrulling og ligger ikke på app.nsff.no ennå.
 
 ## Slik melder du en sak
 
@@ -13,7 +13,7 @@ Dette er stedet for å melde inn **feil**, **forslag** og **spørsmål** til [ap
 ## Slik følger du med
 
 - **[Issues](https://github.com/Grensesnitt/app.nsff.no-issues/issues)** — alle innmeldte saker. Filtrer på labels (`feil`, `forslag`, `under-arbeid`, `planlagt`, `ferdig`).
-- **[Releases](https://github.com/Grensesnitt/app.nsff.no-issues/releases)** — når noe rulles ut til app.nsff.no, legges det her med en liste over hva som er nytt. Trykk "Watch → Custom → Releases" øverst i repoet for å få varsel når en ny versjon kommer.
+- **[Releases](https://github.com/Grensesnitt/app.nsff.no-issues/releases)** — når noe rulles ut til Nye app.nsff.no, legges det her med en liste over hva som er nytt. Trykk "Watch → Custom → Releases" øverst i repoet for å få varsel når en ny versjon kommer.
 - **[Discussions](https://github.com/Grensesnitt/app.nsff.no-issues/discussions)** — for åpne diskusjoner og spørsmål til fellesskapet.
 
 ## Hva med pull requests?
