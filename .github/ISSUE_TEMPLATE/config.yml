@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Diskusjoner
+    url: https://github.com/Grensesnitt/app.nsff.no-issues/discussions
+    about: Generelle spørsmål, dialog og forslag som ikke er ferdig formulert
+  - name: 📦 Releases — hva er nytt?
+    url: https://github.com/Grensesnitt/app.nsff.no-issues/releases
+    about: Se hva som har kommet ut i app.nsff.no

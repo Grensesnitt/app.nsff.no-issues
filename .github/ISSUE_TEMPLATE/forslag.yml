@@ -1,0 +1,40 @@
+name: 💡 Forslag eller ønske
+description: Du har en idé til en ny funksjon eller forbedring
+title: "[Forslag]: "
+labels: ["forslag"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Takk for forslaget! Beskriv gjerne både hva du ønsker og **hvorfor** — det hjelper oss å prioritere.
+  - type: textarea
+    id: hva
+    attributes:
+      label: Hva ønsker du?
+      placeholder: F.eks. "En oversikt over tidligere medlemmer i klubben med fra/til-dato."
+    validations:
+      required: true
+  - type: textarea
+    id: hvorfor
+    attributes:
+      label: Hvorfor er dette nyttig?
+      description: Hvilket problem løser det? Hvem hjelper det?
+      placeholder: F.eks. "Som klubbadmin trenger jeg å se historikk for å forstå konteksten rundt gamle resultater."
+    validations:
+      required: true
+  - type: textarea
+    id: alternativer
+    attributes:
+      label: Har du tenkt på alternative løsninger?
+      description: Valgfritt — hopp over hvis ikke aktuelt.
+  - type: dropdown
+    id: hvem
+    attributes:
+      label: Hvem gjelder det for?
+      multiple: true
+      options:
+        - Medlem
+        - Klubbadmin
+        - Konkurransedommer
+        - NSFF-administrasjon
+        - Vet ikke

@@ -1,0 +1,21 @@
+name: ❓ Spørsmål
+description: Du lurer på hvordan noe i app.nsff.no fungerer
+title: "[Spørsmål]: "
+labels: ["spørsmål"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For generelle diskusjoner anbefaler vi [Discussions](https://github.com/Grensesnitt/app.nsff.no-issues/discussions). Bruk denne malen hvis du vil ha et konkret svar.
+  - type: textarea
+    id: sporsmal
+    attributes:
+      label: Hva lurer du på?
+      placeholder: F.eks. "Hvordan melder jeg ut et medlem som ikke har betalt kontingent?"
+    validations:
+      required: true
+  - type: textarea
+    id: kontekst
+    attributes:
+      label: Kontekst
+      description: Hva har du prøvd, og hva ble du usikker på?

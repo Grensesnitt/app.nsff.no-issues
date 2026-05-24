@@ -1,0 +1,68 @@
+name: 🐞 Feilmelding
+description: Noe i app.nsff.no fungerer ikke som det skal
+title: "[Feil]: "
+labels: ["feil"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Takk for at du melder fra! Jo mer presist du beskriver feilen, jo raskere kan vi rette den.
+  - type: textarea
+    id: hva-skjedde
+    attributes:
+      label: Hva skjedde?
+      description: Beskriv kort hva som gikk galt.
+      placeholder: F.eks. "Når jeg trykker 'Lagre' på medlemskortet, får jeg en rød feilmelding."
+    validations:
+      required: true
+  - type: textarea
+    id: forventet
+    attributes:
+      label: Hva forventet du skulle skje?
+      placeholder: F.eks. "Jeg forventet at endringene ble lagret og jeg ble sendt tilbake til medlemslisten."
+    validations:
+      required: true
+  - type: textarea
+    id: steg
+    attributes:
+      label: Steg for å gjenskape feilen
+      description: Skriv ett steg per linje.
+      placeholder: |
+        1. Logg inn som klubbadmin
+        2. Gå til Medlemmer
+        3. Trykk på et medlem
+        4. Endre noe og trykk Lagre
+    validations:
+      required: true
+  - type: input
+    id: side
+    attributes:
+      label: Hvilken side eller URL gjelder det?
+      placeholder: F.eks. https://app.nsff.no/admin/medlemmer
+  - type: dropdown
+    id: enhet
+    attributes:
+      label: Hva brukte du?
+      options:
+        - PC / Mac (nettleser)
+        - Mobil (nettleser)
+        - Nettbrett (nettleser)
+        - Vet ikke
+    validations:
+      required: true
+  - type: input
+    id: nettleser
+    attributes:
+      label: Nettleser og versjon (hvis du vet)
+      placeholder: F.eks. Chrome 132, Safari 18, Firefox 134
+  - type: textarea
+    id: skjermbilde
+    attributes:
+      label: Skjermbilde (om mulig)
+      description: Dra og slipp bildet inn i feltet. Pass på at det ikke vises sensitiv informasjon om andre personer.
+  - type: input
+    id: versjon
+    attributes:
+      label: Versjon av app.nsff.no (om du vet)
+      description: Du finner versjonsnummeret på innloggingssiden og under /om.
+      placeholder: F.eks. v2.0.0-beta.5
